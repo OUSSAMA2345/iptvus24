@@ -12,6 +12,7 @@ import { WHATSAPP_NUMBER, WHATSAPP_URL, WhatsAppIcon } from "./WhatsApp";
 const links = [
   { label: "Devices", href: "#devices" },
   { label: "Plans", href: "#plans" },
+  { label: "Video", href: "#video" },
   { label: "Setup", href: "#setup" },
   { label: "Guides", href: "/blog" },
   { label: "Reviews", href: "#reviews" },

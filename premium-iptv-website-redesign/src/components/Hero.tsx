@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { heroCinemaLiving } from "../assets";
+import HeroVideo from "./HeroVideo";
 import { AmbientLight, CinemaArtwork } from "./PremiumMotion";
 import Reveal from "./Reveal";
 import { HeroDepthLayers } from "./SpatialScene";
@@ -27,6 +28,12 @@ export default function Hero() {
               <WhatsAppButton ctaLocation="hero">Ask us on WhatsApp</WhatsAppButton>
             </div>
           </div>
+          <a href="#video" className="hero-watch-link">
+            <span className="hero-watch-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" /></svg>
+            </span>
+            Watch how it works <span aria-hidden="true">· 15 sec</span>
+          </a>
           <p className="mt-4 text-sm leading-relaxed text-white/60">
             Review the service terms and regional availability before ordering.
           </p>
@@ -48,6 +55,7 @@ export default function Hero() {
               sizes="(max-width: 1023px) 100vw, 54vw"
               className="aspect-[16/10] w-full object-cover"
             />
+            <HeroVideo />
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#07111f]/80 via-[#07111f]/25 to-transparent"
