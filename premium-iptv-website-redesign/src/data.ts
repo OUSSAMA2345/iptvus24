@@ -199,6 +199,7 @@ export const footerCols: { title: string; links: { label: string; href: string }
       { label: "Compare plans", href: "/#compare-plans" },
       { label: "Compatible Devices", href: "/#devices" },
       { label: "Setup guide", href: "/#setup" },
+      { label: "Watch the video", href: "/#video" },
       { label: "Reviews", href: "/reviews" },
       { label: "Service Status", href: "/status" },
       { label: "Blog", href: "/blog" },

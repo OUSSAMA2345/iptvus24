@@ -10,6 +10,7 @@ import Faq from "./components/Faq";
 import { Footer } from "./components/Closing";
 import { WhatsAppContactSection } from "./components/WhatsApp";
 import SetupGuide from "./components/SetupGuide";
+import VideoShowcase from "./components/VideoShowcase";
 import Reveal from "./components/Reveal";
 
 export type GuideLink = { href: string; title: string };
@@ -23,6 +24,7 @@ export default function App({ guides = [] }: { guides?: GuideLink[] }) {
         <Reveal><TrustBar /></Reveal>
         <Reveal><Devices /></Reveal>
         <Reveal><Features /></Reveal>
+        <Reveal><VideoShowcase /></Reveal>
         <Plans />
         <Reveal><Compare /></Reveal>
         <Reveal><SetupGuide guides={guides} /></Reveal>

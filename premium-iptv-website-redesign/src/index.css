@@ -3,6 +3,7 @@
 @import "./spatial.css";
 @import "./realism.css";
 @import "./blog.css";
+@import "./video.css";
 
 @theme {
   --color-surface: #ffffff;
